@@ -1,6 +1,7 @@
-I picked a clock that looks cool.
-I like 24 hours clock that I can put on second moniter when I am not using it and this seems like a cool thing to pull up. 
-The transition between numbers is my favorite part it smooth and intresting to see the number forming.
-The choice of black and white is clean would like options but the black and white stands out.
-It simple but it is cool to watch and something that I can use functionally.
-http://cubictime.ru/
+# Assignment 1: WebGL Clock Review
+
+A short review of a WebGL project. I picked [Cubic Time](http://cubictime.ru/), a 24-hour clock.
+
+- **Transitions:** my favorite part is watching each number form as the time changes. The movement is smooth and interesting to follow.
+- **Color:** the black and white design is clean and stands out, though I would like to have color options.
+- **Use:** it is simple but useful, and I could keep it open on a second monitor.

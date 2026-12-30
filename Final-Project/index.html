@@ -3,10 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Three.js Project</title>
+  <title>Frogger 3D</title>
+  <style>
+    body { margin: 0; overflow: hidden; background: #000; }
+    #scoreboard { position: absolute; top: 10px; left: 10px; color: white; font: 24px sans-serif; }
+    #controls { position: absolute; bottom: 10px; left: 10px; color: white; font: 16px sans-serif; }
+  </style>
 </head>
 <body>
-  <div id="scoreboard" style="position: absolute; top: 10px; left: 10px; color: white; font-size: 24px;">Score: 0</div>
+  <div id="scoreboard">Score: 0</div>
+  <div id="controls">Move: W A S D &middot; Top view: T</div>
   <script type="module" src="src/main.js"></script>
 </body>
 </html>
